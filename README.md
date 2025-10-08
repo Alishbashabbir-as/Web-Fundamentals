@@ -70,12 +70,6 @@ Example important files:
 - Open `html/home.html` and navigate to product listing and cart pages.
 - Confirm that images load and that clicking cart buttons updates the UI (client-side only).
 
-### Improvements / Next steps (ideas)
-- Make the layout fully responsive for small mobile widths.
-- Replace mock auth/cart with a simple backend (Node/Express or Firebase) to persist data.
-- Add unit / integration tests for JS logic.
-- Use a build step (npm + bundler) to enable modern tooling and easier asset workflow.
-
 ### Contributing
 Feel free to open issues or PRs. Keep changes limited to static assets and document any new files in this `README.md`.
 
