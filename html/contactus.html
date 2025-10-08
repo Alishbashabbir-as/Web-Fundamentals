@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoptify - About Us </title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/contactus.css">
+</head>
+<body>
+    <nav class="navbar bg">
+        <ul class="links-container">
+            <li class="link-item"><a href="home.html" class="link">Home</a></li>
+            <li class="link-item"><a href="product_all.html" class="link">Product</a></li>
+            <li class="link-item"><a href="aboutus.html" class="link">About</a></li>
+            <li class="link-item"><a href="contactus.html" class="link active">Contact Us</a></li>
+        </ul>
+        <div class="user-interactions">
+            <div class="cart">
+                <a href="cart.html">
+                    <img src="../img/cart.png" class="cart-icon" alt="">
+                </a>    
+                <span class="cart-item-count">02</span>
+            </div>
+            <div class="user">
+                <a href="login.html">
+                    <img src="../img/user.png" class= "user-icon" alt="">
+                </a>
+            </div>
+        </div>
+    </nav>
+    <section class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-wrapper">
+                <div class="contact-form">
+                    <h3>Send Us Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" name="name" id="name" placeholder="Your Name">
+                            <p class="error" id="nameError"></p>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" id="email" placeholder="Your Email">
+                            <p class="error" id="emailError"></p>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" id="message" placeholder="Your Message"></textarea>
+                            <p class="error" id="messageError"></p>
+                        </div>
+                        <button type="submit">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <ul>
+                        <li>012-3457843</li>
+                        <li>info.shoptify@gmail.com</li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>
+            Created on: <span id="creationDate">October 25, 2023</span>
+            Last Updated on: <span id="updateDate">December 3, 2023</span>
+            Data Collection Date: <span id="dataCollectionDate">October 26, 2023</span><br>
+        </p>
+
+    </footer>
+
+
+  <script src="../js/contactus.js"></script>
+  </body>
+  </html>
