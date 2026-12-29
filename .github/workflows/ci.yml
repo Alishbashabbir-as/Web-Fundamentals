@@ -12,7 +12,7 @@ on:
 jobs:
   validate:
     name: Validate Website Files
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Linux, X64, ci-cd]
 
     steps:
       - name: Checkout repository
