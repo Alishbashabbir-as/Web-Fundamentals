@@ -1,5 +1,5 @@
 
-name: Website CI
+name: Website CI/CD
 
 on:
   push:
@@ -26,3 +26,20 @@ jobs:
           test -d js
           test -d img
           echo "All required website files are present!"
+
+  deploy:
+    name: Deploy Website
+    needs: validate
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: [self-hosted, Linux, X64, ci-cd]
+
+    steps:
+      - name: Pull latest code
+        run: |
+          cd /home/dev/Real-Projects/Ecom-Website/Web-Fundamentals
+          git pull origin main
+
+      - name: Restart PM2 application
+        run: |
+          pm2 restart shopify
+          pm2 status
