@@ -1,0 +1,28 @@
+
+name: Website CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  validate:
+    name: Validate Website Files
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check required files
+        run: |
+          test -f html/home.html
+          test -f html/product_all.html
+          test -d css
+          test -d js
+          test -d img
+          echo "All required website files are present!"
